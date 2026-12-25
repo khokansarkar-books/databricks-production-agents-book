@@ -1,0 +1,25 @@
+{
+  "name": "dispatch_approved_request",
+  "description": "Submit one stored and approved document request.",
+  "inputSchema": {
+    "type": "object",
+    "properties": {
+      "action_id": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 128
+      }
+    },
+    "required": ["action_id"],
+    "additionalProperties": false
+  },
+  "outputSchema": {
+    "type": "object",
+    "properties": {
+      "status": {"type": "string"},
+      "receipt": {"type": ["string", "null"]}
+    },
+    "required": ["status", "receipt"],
+    "additionalProperties": false
+  }
+}

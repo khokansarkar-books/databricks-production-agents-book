@@ -1,0 +1,30 @@
+# Listing 17.1 — databricks.yml for three deployment targets
+# Building Production Agentic Solutions on Databricks, January 2027 edition
+# Chapter 17, Section 17.4 Describe the Application with a Bundle
+
+bundle:
+  name: book_claims_service
+
+resources:
+  apps:
+    claims_app:
+      name: book-claims-${bundle.target}
+      source_code_path: ./app
+      description: Claims evidence review application
+
+targets:
+  dev:
+    mode: development
+    default: true
+    workspace:
+      host: https://<development-workspace>
+  staging:
+    mode: production
+    workspace:
+      host: https://<staging-workspace>
+      root_path: /Workspace/Shared/book-releases/${bundle.target}
+  prod:
+    mode: production
+    workspace:
+      host: https://<production-workspace>
+      root_path: /Workspace/Shared/book-releases/${bundle.target}
