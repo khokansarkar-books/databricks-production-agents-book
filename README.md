@@ -80,6 +80,12 @@ Expected result: `16 of 16 labs passed`. Run one lab on its own with, for exampl
 
 Each lab writes only to a temporary folder (or to an in-memory SQLite database) and removes it when it finishes, so there is nothing to clean up. If you run the Databricks listings, delete the development catalog objects, experiments and app deployments you created when you are done, as each chapter describes.
 
+## Enjoying the book?
+
+If this book or its code helped you, please consider leaving a short, honest review on Amazon. Reviews help other engineers find the book and help keep the series up to date.
+
+**[Write a review on Amazon](https://www.amazon.com/review/create-review?asin=B0HPWNDSDM)** · ⭐ Star this repository on GitHub
+
 ## Also in The Databricks Data and AI Engineering Series
 
 - [The Data Architect's Guide to Databricks](https://www.amazon.com/dp/B0HCPJPNCR)
