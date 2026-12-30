@@ -86,6 +86,10 @@ If this book or its code helped you, please consider leaving a short, honest rev
 
 **[Write a review on Amazon](https://www.amazon.com/review/create-review?asin=B0HPWNDSDM)** · ⭐ Star this repository on GitHub
 
+## On the website
+
+- [Posts from this book](https://khokansarkar-books.github.io/books/databricks-production-agents/#posts): short, practical fixes for real problems
+
 ## Also in The Databricks Data and AI Engineering Series
 
 - [The Data Architect's Guide to Databricks](https://www.amazon.com/dp/B0HCPJPNCR)
